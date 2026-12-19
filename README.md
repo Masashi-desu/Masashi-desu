@@ -1,14 +1,17 @@
-# ![Masahi_desu](assets/terminal-name.svg)
-
-macOS向けのツールや、ハードウェアのプロトタイプをつくっています。
-
-<a href="https://github.com/Masashi-desu/Masashi-desu.github.io">
+<p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-stone-still.webp">
-    <img src="assets/portfolio-stone.webp" width="620" alt="ポートフォリオをGitHubで見る">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-name.svg#still">
+    <img src="assets/terminal-name.svg" alt="Masahi_desu — macOS向けのツールや、ハードウェアのプロトタイプをつくっています。">
   </picture>
-</a>
+</p>
 
----
+<p>
+  <a href="https://masashi-desu.github.io/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-stone-still.webp">
+      <img src="assets/portfolio-stone.webp" width="620" alt="ポートフォリオを見る">
+    </picture>
+  </a>
+</p>
 
 *Behavior for Behavior.*

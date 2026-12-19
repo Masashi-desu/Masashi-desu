@@ -1,16 +1,14 @@
-## Hi there 👋
+# ![Masahi_desu](assets/terminal-name.svg)
 
-<!--
-**Masashi-desu/Masashi-desu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+macOS向けのツールや、ハードウェアのプロトタイプをつくっています。
 
-Here are some ideas to get you started:
+<a href="https://github.com/Masashi-desu/Masashi-desu.github.io">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-stone-still.webp">
+    <img src="assets/portfolio-stone.webp" width="620" alt="ポートフォリオをGitHubで見る">
+  </picture>
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+*Behavior for Behavior.*
